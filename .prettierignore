@@ -1,0 +1,7 @@
+dist
+node_modules
+src-tauri/target
+src-tauri/gen
+tauri-dev.err.log
+tauri-dev.out.log
+package-lock.json
